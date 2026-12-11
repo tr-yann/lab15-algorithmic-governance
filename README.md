@@ -1,4 +1,4 @@
-# Lab 15: Algorithmic Governance and Automated Decision-Making
+﻿# Lab 15: Algorithmic Governance and Automated Decision-Making
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -14,7 +14,7 @@ A financial institution wants to deploy a third-party automated system to handle
 ## Repository Structure
 - `01-context/`: The automated decision system deployment scenario.
 - `02-architecture/`: EU AI Act risk classification and governance mapping.
-- `03-implementation/`: The third-party vendor assessment questionnaire.
+- `03-put in placeation/`: The third-party vendor assessment questionnaire.
 - `04-operations/`: Algorithmic incident response playbook.
 - `05-governance/`: The corporate algorithmic usage policy.
 
@@ -39,7 +39,7 @@ Une institution financière souhaite déployer un système automatisé tiers pou
 ## Structure du Répertoire
 - `01-context/` : Le scénario de déploiement du système de décision automatisé.
 - `02-architecture/` : Classification des risques EU AI Act et mapping de gouvernance.
-- `03-implementation/` : Le questionnaire d'évaluation du fournisseur tiers.
+- `03-put in placeation/` : Le questionnaire d'évaluation du fournisseur tiers.
 - `04-operations/` : Playbook de réponse aux incidents algorithmiques.
 - `05-governance/` : La politique d'utilisation algorithmique en entreprise.
 

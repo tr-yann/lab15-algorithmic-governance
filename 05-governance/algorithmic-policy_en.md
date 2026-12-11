@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](algorithmic-policy_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](algorithmic-policy_fr.md) | 🇬🇧 English Version
 
 # Corporate Policy on Automated Decision Systems
 

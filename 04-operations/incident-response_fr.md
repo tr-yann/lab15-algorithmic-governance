@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](incident-response_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](incident-response_en.md) | 🇫🇷 Version Française
 
 # Playbook de Réponse aux Incidents Algorithmiques
 

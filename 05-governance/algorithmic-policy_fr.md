@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](algorithmic-policy_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](algorithmic-policy_en.md) | 🇫🇷 Version Française
 
 # Politique d'Entreprise sur les Systèmes de Décision Automatisés
 

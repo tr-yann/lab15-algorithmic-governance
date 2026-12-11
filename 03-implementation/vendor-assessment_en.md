@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](vendor-assessment_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](vendor-assessment_fr.md) | 🇬🇧 English Version
 
 # Third-Party Automated System Assessment
 
@@ -19,7 +19,7 @@
 - **Q:** Where is the data processed and stored?
   - **Vendor Answer:** Data is processed in the EU (Frankfurt region) and stored in the EU. No data leaves the EU.
 
-## 4. Security and Robustness
+## 4. Security and solidness
 - **Q:** How do you protect against "Prompt Injection" (users tricking the bot into revealing other data)?
   - **Vendor Answer:** We use a dual-layer defense: an input classifier that blocks malicious prompts, and an output filter that scans for PII before displaying the response.
 - **Q:** Have you conducted red teaming or adversarial testing?
@@ -31,4 +31,4 @@
 
 ## 6. CISO Assessment
 - **Risk Rating:** Medium.
-- **Condition for Approval:** The vendor must sign a Data Processing Agreement (DPA) and provide the red teaming report. The bank must implement a human-in-the-loop review for all loan rejections above €50,000.
+- **Condition for Approval:** The vendor must sign a Data Processing Agreement (DPA) and provide the red teaming report. The bank must put in place a human-in-the-loop review for all loan rejections above €50,000.

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](vendor-assessment_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](vendor-assessment_en.md) | 🇫🇷 Version Française
 
 # Évaluation d'un Système Automatisé Tiers
 
@@ -19,7 +19,7 @@
 - **Q :** Où les données sont-elles traitées et stockées ?
   - **Réponse du Fournisseur :** Les données sont traitées dans l'UE (région de Francfort) et stockées dans l'UE. Aucune donnée ne quitte l'UE.
 
-## 4. Sécurité et Robustesse
+## 4. Sécurité et solidesse
 - **Q :** Comment vous protégez-vous contre l'"Injection de Prompt" (les utilisateurs trompant le bot pour révéler d'autres données) ?
   - **Réponse du Fournisseur :** Nous utilisons une défense à double couche : un classificateur d'entrée qui bloque les prompts malveillants, et un filtre de sortie qui scanne les PII avant d'afficher la réponse.
 - **Q :** Avez-vous mené des tests d'intrusion ou des tests contradictoires (red teaming) ?

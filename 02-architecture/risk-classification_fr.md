@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](risk-classification_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](risk-classification_en.md) | 🇫🇷 Version Française
 
 # Classification des Risques EU AI Act
 
@@ -13,7 +13,7 @@ L'EU AI Act classe les systèmes en fonction du risque qu'ils posent pour la san
 ## 2. Classification du Chatbot FinBank
 - **Fonction :** Le chatbot répond aux questions sur les soldes de comptes et traite les demandes de pré-approbation de prêt.
 - **Évaluation Juridique :** Étant donné que le chatbot aide à la **notation de crédit** (pré-approbation de prêt), il est classé comme un **Système à Haut Risque** au titre de l'Annexe III de l'AI Act.
-- **Impact :** Cette classification signifie que FinBank ne peut pas simplement "le brancher". Elle doit mettre en œuvre un cadre de gouvernance rigoureux.
+- **Impact :** Cette classification signifie que FinBank ne peut pas sput in place "le brancher". Elle doit mettre en œuvre un cadre de gouvernance rigoureux.
 
 ## 3. Obligations de Conformité pour les Systèmes à Haut Risque
 En tant que déployeur d'un système à haut risque, FinBank doit :

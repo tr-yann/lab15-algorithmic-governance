@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
 
 # Retrospective: Lab 15
 
@@ -12,4 +12,4 @@
 
 ## Residual Risks
 - **Black Box Models:** Even with model cards, some foundation models are "black boxes." We may never fully understand why the algorithm made a specific decision. We mitigate this by enforcing human review for high-impact decisions.
-- **Regulatory Evolution:** The EU AI Act is new, and the implementing standards (ISO 42001) are still maturing. The policy will need to be updated as regulators issue new guidance.
+- **Regulatory Evolution:** The EU AI Act is new, and the put in placeing standards (ISO 42001) are still maturing. The policy will need to be updated as regulators issue new guidance.
