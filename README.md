@@ -1,4 +1,4 @@
-﻿# Lab 15: Algorithmic Governance and Automated Decision-Making
+﻿# Lab 15: Algorithmic Governance and Automated Decision Making
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -44,4 +44,6 @@ Une institution financière souhaite déployer un système automatisé tiers pou
 - `05-governance/` : La politique d'utilisation algorithmique en entreprise.
 
 </details>
+
+
 
