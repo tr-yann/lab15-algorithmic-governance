@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 15
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - **Modèles "Boîte Noire" :** Même avec des model cards, certains modèles de fondation sont des "boîtes noires". Nous ne comprendrons peut-être jamais pleinement pourquoi l'algorithme a pris une décision spécifique. Nous atténuons cela en imposant une révision humaine pour les décisions à fort impact.
 - **Évolution Réglementaire :** L'EU AI Act est nouveau et les normes de mise en œuvre (ISO 42001) sont encore en maturation. La politique devra être mise à jour au fur et à mesure que les régulateurs publient de nouvelles directives.
+

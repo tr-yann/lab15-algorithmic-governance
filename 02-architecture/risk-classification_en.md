@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](risk-classification_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](risk-classification_fr.md) | English Version
 
 # EU AI Act Risk Classification
 
@@ -23,3 +23,4 @@ As a deployer of a High-Risk system, FinBank must:
 4. **Record-Keeping:** Automatically log every decision the system makes (Article 12).
 5. **Human Oversight:** Ensure a human can override the machine's decision (Article 14).
 6. **Transparency:** Notify the customer that they are interacting with a machine (Article 52).
+

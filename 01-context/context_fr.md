@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : Déploiement d'un Système de Décision Automatisé
 
@@ -21,3 +21,4 @@
 2. **Diligence Raisonnable du Fournisseur :** Une évaluation complétée de la gouvernance du fournisseur.
 3. **Contrôles Techniques :** Des exigences pour les défenses contre l'injection de prompt et l'anonymisation des données.
 4. **Gouvernance :** Une politique d'entreprise définissant ce que les employés sont autorisés à faire avec les outils génératifs publics.
+

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](algorithmic-policy_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](algorithmic-policy_fr.md) | English Version
 
 # Corporate Policy on Automated Decision Systems
 
@@ -21,3 +21,4 @@ All vendors providing automated decision systems must:
 1. Provide a model card and technical documentation.
 2. Allow FinBank to conduct an audit of their training data.
 3. Comply with the EU AI Act (even if the vendor is based outside the EU).
+

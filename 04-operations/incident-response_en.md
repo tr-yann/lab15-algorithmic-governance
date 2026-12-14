@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](incident-response_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](incident-response_fr.md) | English Version
 
 # Algorithmic Incident Response Playbook
 
@@ -23,3 +23,4 @@ The FinBank automated loan system suddenly starts rejecting a disproportionate n
 ## 5. Phase 4: Regulatory Reporting
 - **GDPR Article 22:** The bank must notify the DPO. If the automated decision caused financial harm, the customer has the right to demand a human review.
 - **EU AI Act:** If the incident caused harm to fundamental rights, it must be reported to the national market surveillance authority.
+

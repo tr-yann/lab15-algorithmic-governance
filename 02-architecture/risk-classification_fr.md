@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](risk-classification_en.md) | 🇫🇷 Version Française
+﻿[Read in English](risk-classification_en.md) | Version Française
 
 # Classification des Risques EU AI Act
 
@@ -23,3 +23,4 @@ En tant que déployeur d'un système à haut risque, FinBank doit :
 4. **Tenue de Registres :** Enregistrer automatiquement chaque décision prise par le système (Article 12).
 5. **Supervision Humaine :** S'assurer qu'un humain peut annuler la décision de la machine (Article 14).
 6. **Transparence :** Notifier au client qu'il interagit avec une machine (Article 52).
+

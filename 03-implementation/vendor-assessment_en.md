@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](vendor-assessment_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](vendor-assessment_fr.md) | English Version
 
 # Third-Party Automated System Assessment
 
@@ -32,3 +32,4 @@
 ## 6. CISO Assessment
 - **Risk Rating:** Medium.
 - **Condition for Approval:** The vendor must sign a Data Processing Agreement (DPA) and provide the red teaming report. The bank must put in place a human-in-the-loop review for all loan rejections above €50,000.
+

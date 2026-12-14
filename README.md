@@ -1,6 +1,6 @@
 ﻿# Lab 15: Algorithmic Governance and Automated Decision Making
 
-🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
+English Version (Scroll down for French Version)
 
 ## Business Problem
 A financial institution wants to deploy a third-party automated system to handle customer loan applications and inquiries. The CISO and DPO must assess the vendor against the EU AI Act, GDPR Article 22, and ISO 42001. They need to determine if the system is "High-Risk," what the data privacy implications are, and how to govern the vendor relationship.
@@ -21,7 +21,7 @@ A financial institution wants to deploy a third-party automated system to handle
 ---
 
 <details>
-<summary><b>🇫🇷 Cliquez ici pour lire la version française</b></summary>
+<summary><b>Cliquez ici pour lire la version française</b></summary>
 
 <br>
 
@@ -44,6 +44,7 @@ Une institution financière souhaite déployer un système automatisé tiers pou
 - `05-governance/` : La politique d'utilisation algorithmique en entreprise.
 
 </details>
+
 
 
 

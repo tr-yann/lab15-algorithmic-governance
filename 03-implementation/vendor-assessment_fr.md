@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](vendor-assessment_en.md) | 🇫🇷 Version Française
+﻿[Read in English](vendor-assessment_en.md) | Version Française
 
 # Évaluation d'un Système Automatisé Tiers
 
@@ -32,3 +32,4 @@
 ## 6. Évaluation du CISO
 - **Niveau de Risque :** Moyen.
 - **Condition d'Approbation :** Le fournisseur doit signer un Accord de Traitement des Données (DPA) et fournir le rapport de test contradictoire. La banque doit mettre en œuvre une revue humaine (human-in-the-loop) pour tous les refus de prêt supérieurs à 50 000 €.
+

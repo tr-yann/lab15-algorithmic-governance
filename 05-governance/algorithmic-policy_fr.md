@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](algorithmic-policy_en.md) | 🇫🇷 Version Française
+﻿[Read in English](algorithmic-policy_en.md) | Version Française
 
 # Politique d'Entreprise sur les Systèmes de Décision Automatisés
 
@@ -21,3 +21,4 @@ Tous les fournisseurs de systèmes de décision automatisés doivent :
 1. Fournir une model card et une documentation technique.
 2. Permettre à FinBank de réaliser un audit de leurs données d'entraînement.
 3. Se conformer à l'EU AI Act (même si le fournisseur est basé en dehors de l'UE).
+

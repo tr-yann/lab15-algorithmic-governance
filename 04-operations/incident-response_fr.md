@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](incident-response_en.md) | 🇫🇷 Version Française
+﻿[Read in English](incident-response_en.md) | Version Française
 
 # Playbook de Réponse aux Incidents Algorithmiques
 
@@ -23,3 +23,4 @@ Le système automatisé de prêt de FinBank commence soudainement à rejeter un 
 ## 5. Phase 4 : Déclaration Réglementaire
 - **RGPD Article 22 :** La banque doit notifier le DPO. Si la décision automatisée a causé un préjudice financier, le client a le droit d'exiger une révision humaine.
 - **EU AI Act :** Si l'incident a causé un préjudice aux droits fondamentaux, il doit être signalé à l'autorité nationale de surveillance du marché.
+

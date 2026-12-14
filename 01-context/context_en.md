@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: Automated Decision System Deployment
 
@@ -21,3 +21,4 @@
 2. **Vendor Due Diligence:** A completed assessment of the vendor's governance.
 3. **Technical Controls:** Requirements for prompt injection defenses and data anonymization.
 4. **Governance:** A corporate policy defining what employees are allowed to do with public generative tools.
+
