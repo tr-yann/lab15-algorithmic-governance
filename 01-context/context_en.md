@@ -1,7 +1,7 @@
 # Context: Rules-Based Automated Credit Decisions
 
 ## Scenario
-FinBank intends to procure a third-party rules engine for parts of its consumer-credit journey. The engine applies documented eligibility criteria, affordability thresholds and decision tables. It may recommend an outcome to a credit officer or, for narrowly defined low-impact cases, execute a pre-approved decision. It does not use machine learning or generative systems.
+FinBank intends to procure a third-party rules engine for parts of its consumer-credit journey. The engine applies documented eligibility criteria, affordability thresholds and decision tables. It may recommend an outcome to a credit officer or, for narrowly defined low-impact cases, execute a pre-approved decision. It applies deterministic rules and documented decision tables.
 
 ## Principal Risks
 1. **Fundamental rights and customer treatment:** Incorrect, opaque or discriminatory rules may unfairly deny access to credit or apply inconsistent terms.
