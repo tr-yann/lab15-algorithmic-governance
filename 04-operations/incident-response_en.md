@@ -1,26 +1,33 @@
-﻿[Lire en Français](incident-response_fr.md) | English Version
+# Automated Decision System Incident Response Playbook
 
-# Algorithmic Incident Response Playbook
+## 1. Scenario
+A rules-engine release causes a material increase in credit refusals for a defined customer segment. Initial triage indicates a changed affordability threshold and a possible source-data mapping defect.
 
-## 1. The Scenario
-The FinBank automated loan system suddenly starts rejecting a disproportionate number of loan applications from a specific demographic group. A customer complains on social media, and the issue goes viral.
+## 2. Detection and triage
+1. Detect unusual approval/refusal rates, complaints, override rates, data-quality failures or deviations from approved thresholds.
+2. Open an incident record; assign an incident lead, Credit Risk owner, DPO and Legal contact.
+3. Identify affected rule versions, deployment windows, data sources and customer cohorts.
+4. If customer harm or systemic impact is plausible, suspend the affected rule or route all impacted cases to qualified human review. Preserve safe service where possible.
 
-## 2. Phase 1: Detection and Triage
-1. **Identify the Anomaly:** The monitoring team notices a spike in loan rejections and a drop in customer satisfaction (CSAT) for a specific region.
-2. **Isolate the System:** Do not shut down the entire loan system (this would halt the business). Instead, switch the system to "Human Review Mode" (a human must approve every rejection).
-3. **Preserve Logs:** Take a snapshot of the system's logs and decision outputs for the last 30 days. Do not overwrite the database.
+## 3. Investigation and evidence preservation
+1. Preserve immutable copies of rule versions, approvals, input provenance, decision traces, system logs and deployment records.
+2. Compare the affected release with the last approved version and reproduce representative outcomes.
+3. Check source-data mapping, threshold configuration, access logs, unauthorised changes and supplier activity.
+4. Assess the scale of impact, customer detriment, disparate outcomes, data-protection implications and any personal-data breach.
+5. Do not overwrite or silently correct historical decision records.
 
-## 3. Phase 2: Investigation
-1. **Check the Data Pipeline:** Did the vendor update the underlying model? Did a recent data feed cause a shift in the data distribution (Data Drift)?
-2. **Audit the Bias:** Run the fairness metrics against the recent transactions. Is the model violating the "Equalized Odds" threshold?
-3. **Engage the Vendor:** Escalate the issue to TechNova AI. Demand an explanation of any recent model changes.
+## 4. Containment and recovery
+1. Roll back to the last validated rule set or disable the affected decision path.
+2. Require documented human review for affected applications and any decisions with significant customer impact.
+3. Correct the data or rule defect through maker-checker approval and regression testing.
+4. Reprocess affected cases where lawful and appropriate; notify and remediate impacted customers through approved channels.
+5. Resume automation only after independent validation and approval by Credit Risk, Compliance and the accountable business owner.
 
-## 4. Phase 3: Remediation
-1. **Rollback:** If the vendor released a new model version recently, roll back to the previous, stable version.
-2. **Retrain:** If the issue is data drift, the vendor must retrain the model on a balanced, representative dataset.
-3. **Customer Remediation:** Identify all customers who were unfairly rejected during the incident window. Reach out to them, apologize, and manually review their applications.
+## 5. Regulatory and customer response
+- Assess GDPR personal-data breach notification duties separately from the Article 22 rights and safeguards analysis.
+- Provide affected individuals with clear information and access to applicable review or contest mechanisms.
+- Assess reporting duties to financial supervisors and consumer-protection authorities based on the institution's jurisdiction, licence and materiality thresholds.
+- Record decisions, rationale, notifications, customer outcomes and lessons learned.
 
-## 5. Phase 4: Regulatory Reporting
-- **GDPR Article 22:** The bank must notify the DPO. If the automated decision caused financial harm, the customer has the right to demand a human review.
-- **EU AI Act:** If the incident caused harm to fundamental rights, it must be reported to the national market surveillance authority.
-
+## 6. Closure criteria
+The incident may close only when the root cause is documented, the affected population is reconciled, customer remediation is tracked, controls are retested, residual risks are accepted by an authorised owner and post-incident actions have due dates.
