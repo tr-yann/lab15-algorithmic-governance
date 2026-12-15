@@ -1,26 +1,26 @@
-﻿[Lire en Français](risk-classification_fr.md) | English Version
+# Risk Classification for Automated Decisions
 
-# EU AI Act Risk Classification
+## 1. Classify by decision impact
+Classify each use case by its actual effect, not by the technology label.
 
-## 1. The Four Risk Tiers
-The EU AI Act classifies systems based on the risk they pose to the health, safety, or fundamental rights of citizens.
+| Tier | Decision type | Governance baseline |
+| --- | --- | --- |
+| 1 — Administrative | Routing, document completeness checks, appointment scheduling | Access control, accuracy checks, audit logging and manual correction |
+| 2 — Material but reviewable | Eligibility recommendation or affordability flag reviewed by an authorised officer before decision | Approved rules, documented rationale, reviewer competence, override logging and periodic outcome testing |
+| 3 — Significant automated decision | Solely automated decision that may produce legal or similarly significant effects for an individual | Legal assessment under GDPR Article 22, applicable exception analysis, safeguards, meaningful information, human intervention where required and contest process |
+| 4 — Critical / systemic | A rules change or data defect may affect a large customer population or create systemic unfairness | Formal change approval, independent testing, staged deployment, kill switch, rollback and executive risk acceptance |
 
-1. **Unacceptable Risk:** Banned entirely (e.g., social scoring by governments, subliminal manipulation).
-2. **High Risk:** Permitted, but subject to strict compliance (e.g., critical infrastructure, employment decisions, credit scoring).
-3. **Limited Risk:** Subject to transparency obligations (e.g., chatbots must disclose they are machines).
-4. **Minimal Risk:** No specific obligations (e.g., spam filters, video games).
+## 2. FinBank assessment
+- **Function:** Apply eligibility and affordability rules to consumer-credit applications.
+- **Decision path:** A recommendation is reviewed by a credit officer for standard cases. Any automated refusal or other decision with legal or similarly significant effects must be separately assessed against Article 22.
+- **Legal conclusion:** Do not assume Article 22 applies to every rules-based calculation or that human review automatically makes a decision non-automated. Document the actual decision path, the meaningfulness of human intervention and the applicable legal basis for each use case.
+- **Required evidence:** Process maps, rule catalogue, data dictionary, decision logs, reviewer guidance, override records, customer notices and DPIA where required.
 
-## 2. Classifying the FinBank Chatbot
-- **Function:** The chatbot answers questions about account balances and processes loan pre-approval requests.
-- **Legal Assessment:** Because the chatbot assists with **credit scoring** (loan pre-approval), it is classified as a **High-Risk System** under Annex III of the AI Act.
-- **Impact:** This classification means FinBank cannot just "plug it in." They must put in place a rigorous governance framework.
-
-## 3. Compliance Obligations for High-Risk Systems
-As a deployer of a High-Risk system, FinBank must:
-1. **Risk Management System:** Establish a continuous risk management process (Article 9).
-2. **Data Governance:** Ensure the vendor used high-quality, unbiased data to train the model (Article 10).
-3. **Technical Documentation:** Maintain a dossier proving how the system works.
-4. **Record-Keeping:** Automatically log every decision the system makes (Article 12).
-5. **Human Oversight:** Ensure a human can override the machine's decision (Article 14).
-6. **Transparency:** Notify the customer that they are interacting with a machine (Article 52).
-
+## 3. Minimum control requirements
+1. Maintain an inventory of decision use cases, owners, purposes and affected customer groups.
+2. Version-control rules and require maker-checker approval before production changes.
+3. Test accuracy, consistency, disparate outcomes and edge cases before release and periodically thereafter.
+4. Record the rule version, input data provenance, output, reason codes, reviewer action and timestamp for each decision.
+5. Provide clear customer information and a practical route to request human intervention or contest a decision where required.
+6. Reconcile source data, restrict privileged access and monitor supplier and API activity.
+7. Define suspension thresholds, rollback procedures and customer-remediation ownership.
