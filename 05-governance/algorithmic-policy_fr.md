@@ -1,24 +1,29 @@
-﻿[Read in English](algorithmic-policy_en.md) | Version Française
+# Politique d'entreprise relative aux systèmes de décision automatisée
 
-# Politique d'Entreprise sur les Systèmes de Décision Automatisés
+## 1. Objet et périmètre
+Cette politique encadre la conception, l'acquisition, la configuration et l'utilisation de systèmes de décision automatisée ayant un effet sur les clients, les salariés ou d'autres personnes. Elle s'applique aux responsables métier, Risques de crédit, Conformité, Juridique, DPO, IT, Sécurité et fournisseurs tiers.
 
-## 1. Objectif
-Cette politique établit les règles pour le développement, l'acquisition et l'utilisation de systèmes de décision automatisés chez FinBank. Elle garantit la conformité avec l'EU AI Act, le RGPD et l'appétit pour le risque interne.
+## 2. Responsabilités
+- Chaque cas d'usage dispose d'un responsable métier et d'un propriétaire de risque identifiés.
+- Juridique, Conformité et DPO évaluent les exigences applicables avant le déploiement.
+- IT et Sécurité approuvent l'architecture, les accès, la journalisation, la résilience et les contrôles fournisseurs.
+- Les Risques de crédit approuvent les critères de décision, seuils, tests et contrôles pour les cas d'usage crédit.
 
-## 2. Périmètre
-Cette politique s'applique à tous les employés, sous-traitants et fournisseurs tiers qui construisent ou utilisent des systèmes prenant des décisions automatisées affectant les clients (ex: approbations de prêt, limites de crédit, détection de fraude).
+## 3. Garanties décisionnelles
+- Aucune décision exclusivement automatisée produisant des effets juridiques ou similaires importants ne peut être déployée sans analyse documentée de l'article 22 du RGPD, des éventuelles exceptions et des garanties applicables.
+- Lorsqu'une revue humaine est requise, le réviseur doit disposer de l'autorité, des compétences, des informations et du temps nécessaires pour réexaminer réellement le résultat.
+- Les clients reçoivent une information claire et un moyen pratique d'exercer les droits applicables, de demander une intervention ou de contester une décision.
+- Les décisions doivent être cohérentes, proportionnées, explicables en langage clair et fondées sur des critères documentés.
 
-## 3. Le Mandat du "Human in the Loop" (Humain dans la Boucle)
-- **Décisions à Haut Risque :** Pour toute décision automatisée ayant un impact significatif sur le bien-être financier d'un client (ex: refuser un prêt immobilier), un humain doit avoir le dernier mot. La machine ne peut fournir qu'une *recommandation*.
-- **Exception :** Les décisions à fort volume et à faible impact (ex: signaler une transaction de 10 € pour fraude) peuvent être entièrement automatisées, à condition que le client puisse facilement faire appel.
+## 4. Gouvernance des règles et des données
+- Tenir un catalogue approuvé des règles, avec responsable, justification, version, date d'effet et historique des changements.
+- Imposer des tests indépendants et une approbation à deux personnes avant toute modification importante.
+- Utiliser uniquement des données nécessaires, exactes, pertinentes et obtenues licitement pour la finalité déclarée.
+- Définir les procédures de conservation, suppression, accès, rectification et exercice des droits.
+- Tester la qualité des données, les cas limites, les écarts de résultats et les effets involontaires de variables de substitution.
 
-## 4. Règles d'Utilisation des Données
-- **Données Clients :** Les données clients ne peuvent pas être utilisées pour entraîner des modèles de fondation sans consentement explicite et éclairé.
-- **Outils Génératifs Publics :** Il est strictement interdit aux employés de coller des données personnelles (PII), du code source ou des données financières internes dans des outils génératifs publics (ex: ChatGPT, Claude).
+## 5. Exigences fournisseurs
+Les fournisseurs doivent communiquer la logique décisionnelle et les historiques de changement, permettre les audits et accès réglementaires, déclarer les sous-traitants et lieux de traitement, respecter les exigences de sécurité et de résilience, notifier les incidents dans les délais contractuels, assurer la restitution/suppression des données et maintenir un plan de sortie testé.
 
-## 5. Exigences pour les Fournisseurs
-Tous les fournisseurs de systèmes de décision automatisés doivent :
-1. Fournir une model card et une documentation technique.
-2. Permettre à FinBank de réaliser un audit de leurs données d'entraînement.
-3. Se conformer à l'EU AI Act (même si le fournisseur est basé en dehors de l'UE).
-
+## 6. Surveillance et dérogations
+Surveiller les taux d'acceptation/refus, dérogations, réclamations, recours, défauts de qualité des données, changements de règles et résultats clients. Tout écart significatif déclenche une enquête et, si nécessaire, une suspension. Toute dérogation exige une justification métier, une analyse de risques, un approbateur nommé et une date d'expiration.
