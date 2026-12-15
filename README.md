@@ -1,50 +1,44 @@
-﻿# Lab 15: Algorithmic Governance and Automated Decision Making
+# Lab 15: Algorithmic Governance and Automated Decision Systems
 
 English Version (Scroll down for French Version)
 
 ## Business Problem
-A financial institution wants to deploy a third-party automated system to handle customer loan applications and inquiries. The CISO and DPO must assess the vendor against the EU AI Act, GDPR Article 22, and ISO 42001. They need to determine if the system is "High-Risk," what the data privacy implications are, and how to govern the vendor relationship.
+A financial institution plans to procure a third-party, rules-based system to support or automate selected customer credit decisions. The CISO, DPO, Compliance and Credit Risk functions must assess the decision logic, legal basis, customer safeguards, data protection, security and supplier controls before deployment.
 
 ## Key Features
-- **Risk Classification:** Determining if the automated system falls under Unacceptable, High, Limited, or Minimal risk categories.
-- **Governance Framework Alignment:** Applying the NIST AI RMF functions (Govern, Map, Measure, Manage) without the "AI" buzzwords.
-- **Vendor Assessment:** A questionnaire to evaluate the vendor's transparency, bias, and data handling.
-- **Incident Response:** A playbook for when the algorithm produces biased results, leaks data, or is manipulated.
+- **Decision Classification:** Identify decisions with legal or similarly significant effects and determine whether GDPR Article 22 applies.
+- **Governance Framework:** Establish accountable decision owners, approval thresholds, change control, monitoring and independent challenge.
+- **Vendor Assessment:** Review rule transparency, version control, test evidence, audit trails, data handling, resilience and subcontractors.
+- **Incident Response:** Detect harmful outcomes, suspend affected rules, route cases to human review and remediate impacted customers.
 
 ## Repository Structure
-- `01-context/`: The automated decision system deployment scenario.
-- `02-architecture/`: EU AI Act risk classification and governance mapping.
-- `03-implementation/`: The third-party vendor assessment questionnaire.
-- `04-operations/`: Algorithmic incident response playbook.
-- `05-governance/`: The corporate algorithmic usage policy.
+- `01-context/`: Business scenario and control objectives.
+- `02-architecture/`: Decision-risk classification and governance design.
+- `03-implementation/`: Third-party supplier assessment.
+- `04-operations/`: Decision-system incident response playbook.
+- `05-governance/`: Corporate policy for automated decisions.
 
 ---
 
 <details>
-<summary><b>Cliquez ici pour lire la version française</b></summary>
+<summary><b>Version française</b></summary>
 
-<br>
+# Lab 15 : Gouvernance Algorithmique et Systèmes de Décision Automatisée
 
-# Lab 15 : Gouvernance Algorithmique et Prise de Décision Automatisée
+## Problématique métier
+Un établissement financier envisage de recourir à un système tiers fondé sur des règles déterministes afin d'assister ou d'automatiser certaines décisions de crédit. Le RSSI, le DPO, la Conformité et la Direction des Risques doivent évaluer la logique décisionnelle, la base juridique, les garanties offertes aux clients, la protection des données, la sécurité et les contrôles du fournisseur avant tout déploiement.
 
-## Le Problème Métier
-Une institution financière souhaite déployer un système automatisé tiers pour gérer les demandes de prêt et les réclamations des clients. Le CISO et le DPO doivent évaluer le fournisseur par rapport à l'EU AI Act, à l'Article 22 du RGPD et à l'ISO 42001. Ils doivent déterminer si le système est "à haut risque", quelles sont les implications en matière de protection de la vie privée et comment gouverner la relation avec le fournisseur.
+## Fonctionnalités clés
+- **Classification des décisions :** Identifier les décisions produisant des effets juridiques ou significatifs et déterminer l'applicabilité de l'article 22 du RGPD.
+- **Cadre de gouvernance :** Définir les responsables, seuils d'approbation, contrôles des changements, mécanismes de surveillance et revues indépendantes.
+- **Évaluation du fournisseur :** Examiner la transparence des règles, leur versionnement, les tests, les journaux d'audit, le traitement des données, la résilience et les sous-traitants.
+- **Gestion des incidents :** Détecter les effets préjudiciables, suspendre les règles concernées, orienter les dossiers vers une revue humaine et remédier aux impacts clients.
 
-## Fonctionnalités Clés
-- **Classification des Risques :** Déterminer si le système automatisé relève des catégories de risque Inacceptable, Élevé, Limité ou Minimal.
-- **Alignement sur le Cadre de Gouvernance :** Application des fonctions NIST AI RMF (Gouverner, Cartographier, Mesurer et Gérer) sans les termes à la mode.
-- **Évaluation du Fournisseur :** Un questionnaire pour évaluer la transparence, les biais et la gestion des données du fournisseur.
-- **Réponse aux Incidents :** Un playbook pour le cas où l'algorithme produit des résultats biaisés, fuit des données ou est manipulé.
-
-## Structure du Répertoire
-- `01-context/` : Le scénario de déploiement du système de décision automatisé.
-- `02-architecture/` : Classification des risques EU AI Act et mapping de gouvernance.
-- `03-implementation/` : Le questionnaire d'évaluation du fournisseur tiers.
-- `04-operations/` : Playbook de réponse aux incidents algorithmiques.
-- `05-governance/` : La politique d'utilisation algorithmique en entreprise.
+## Structure du dépôt
+- `01-context/` : Scénario métier et objectifs de contrôle.
+- `02-architecture/` : Classification des risques décisionnels et conception de la gouvernance.
+- `03-implementation/` : Évaluation du fournisseur tiers.
+- `04-operations/` : Procédure de réponse aux incidents décisionnels.
+- `05-governance/` : Politique d'entreprise relative aux décisions automatisées.
 
 </details>
-
-
-
-
