@@ -1,26 +1,26 @@
-﻿[Read in English](risk-classification_en.md) | Version Française
+# Classification des risques des décisions automatisées
 
-# Classification des Risques EU AI Act
+## 1. Classer selon l'impact de la décision
+Chaque cas d'usage doit être classé selon ses effets réels, et non selon l'étiquette technologique.
 
-## 1. Les Quatre Niveaux de Risque
-L'EU AI Act classe les systèmes en fonction du risque qu'ils posent pour la santé, la sécurité ou les droits fondamentaux des citoyens.
+| Niveau | Type de décision | Socle de gouvernance |
+| --- | --- | --- |
+| 1 — Administratif | Routage, vérification de complétude, prise de rendez-vous | Contrôle d'accès, vérification de l'exactitude, journalisation et correction manuelle |
+| 2 — Matériel avec revue | Recommandation d'éligibilité ou indicateur de solvabilité examiné par un agent habilité avant décision | Règles approuvées, justification documentée, compétence du réviseur, journal des dérogations et tests périodiques des résultats |
+| 3 — Décision automatisée significative | Décision exclusivement automatisée pouvant produire des effets juridiques ou similaires importants pour une personne | Analyse juridique au titre de l'article 22 du RGPD, examen des exceptions et garanties, information compréhensible, intervention humaine lorsque requise et procédure de contestation |
+| 4 — Critique / systémique | Modification de règles ou défaut de données susceptible d'affecter une population importante ou de créer une inégalité systémique | Approbation formelle des changements, tests indépendants, déploiement progressif, arrêt d'urgence, retour arrière et acceptation du risque par la direction compétente |
 
-1. **Risque Inacceptable :** Totalement interdit (ex: notation sociale par les gouvernements, manipulation subliminale).
-2. **Haut Risque :** Autorisé, mais soumis à une conformité stricte (ex: infrastructure critique, décisions d'emploi, notation de crédit).
-3. **Risque Limité :** Soumis à des obligations de transparence (ex: les chatbots doivent divulguer qu'ils sont des machines).
-4. **Risque Minimal :** Aucune obligation spécifique (ex: filtres anti-spam, jeux vidéo).
+## 2. Évaluation de FinBank
+- **Fonction :** appliquer des règles d'éligibilité et de solvabilité aux demandes de crédit à la consommation.
+- **Parcours décisionnel :** une recommandation est examinée par un analyste crédit pour les cas standards. Tout refus automatisé ou toute décision produisant des effets juridiques ou similaires importants doit faire l'objet d'une analyse spécifique au regard de l'article 22.
+- **Conclusion juridique :** ne pas supposer que l'article 22 s'applique à tout calcul fondé sur des règles, ni qu'une intervention humaine rend automatiquement la décision non automatisée. Documenter le parcours réel, la portée effective de l'intervention humaine et la base juridique applicable à chaque cas.
+- **Preuves requises :** cartographies de processus, catalogue de règles, dictionnaire de données, journaux de décision, consignes de revue, dérogations, informations clients et AIPD si nécessaire.
 
-## 2. Classification du Chatbot FinBank
-- **Fonction :** Le chatbot répond aux questions sur les soldes de comptes et traite les demandes de pré-approbation de prêt.
-- **Évaluation Juridique :** Étant donné que le chatbot aide à la **notation de crédit** (pré-approbation de prêt), il est classé comme un **Système à Haut Risque** au titre de l'Annexe III de l'AI Act.
-- **Impact :** Cette classification signifie que FinBank ne peut pas sput in place "le brancher". Elle doit mettre en œuvre un cadre de gouvernance rigoureux.
-
-## 3. Obligations de Conformité pour les Systèmes à Haut Risque
-En tant que déployeur d'un système à haut risque, FinBank doit :
-1. **Système de Gestion des Risques :** Établir un processus continu de gestion des risques (Article 9).
-2. **Gouvernance des Données :** S'assurer que le fournisseur a utilisé des données de haute qualité et non biaisées pour entraîner le modèle (Article 10).
-3. **Documentation Technique :** Tenir un dossier prouvant le fonctionnement du système.
-4. **Tenue de Registres :** Enregistrer automatiquement chaque décision prise par le système (Article 12).
-5. **Supervision Humaine :** S'assurer qu'un humain peut annuler la décision de la machine (Article 14).
-6. **Transparence :** Notifier au client qu'il interagit avec une machine (Article 52).
-
+## 3. Exigences minimales de contrôle
+1. Tenir un inventaire des cas d'usage, responsables, finalités et catégories de clients concernés.
+2. Versionner les règles et imposer une approbation à deux personnes avant toute modification en production.
+3. Tester l'exactitude, la cohérence, les écarts de résultats et les cas limites avant chaque mise en production puis périodiquement.
+4. Enregistrer pour chaque décision la version des règles, la provenance des données, le résultat, les motifs, l'action du réviseur et l'horodatage.
+5. Fournir une information claire et un moyen pratique de demander une intervention humaine ou de contester une décision lorsque cela est requis.
+6. Rapprocher les données sources, limiter les privilèges et surveiller les activités du fournisseur et des API.
+7. Définir les seuils de suspension, le retour arrière et les responsabilités de réparation des préjudices clients.
