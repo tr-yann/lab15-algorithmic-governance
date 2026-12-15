@@ -1,7 +1,7 @@
 # Contexte : décisions de crédit automatisées fondées sur des règles
 
 ## Scénario
-FinBank envisage d'acquérir un moteur de règles tiers pour certaines étapes de son parcours de crédit à la consommation. Le moteur applique des critères d'éligibilité documentés, des seuils de solvabilité et des tables de décision. Il peut recommander un résultat à un analyste crédit ou, pour des cas à faible impact strictement définis, exécuter une décision préalablement approuvée. Il n'utilise ni apprentissage automatique ni système génératif.
+FinBank envisage d'acquérir un moteur de règles tiers pour certaines étapes de son parcours de crédit à la consommation. Le moteur applique des critères d'éligibilité documentés, des seuils de solvabilité et des tables de décision. Il peut recommander un résultat à un analyste crédit ou, pour des cas à faible impact strictement définis, exécuter une décision préalablement approuvée. Il applique des règles déterministes et des tables de décision documentées.
 
 ## Principaux risques
 1. **Droits fondamentaux et traitement des clients :** des règles incorrectes, opaques ou discriminatoires peuvent conduire à des refus injustifiés ou à des conditions incohérentes.
