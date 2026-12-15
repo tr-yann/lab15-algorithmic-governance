@@ -12,7 +12,7 @@ This policy governs the design, procurement, configuration and use of automated 
 ## 3. Decision safeguards
 - No solely automated decision with legal or similarly significant effects may be deployed without a documented assessment of GDPR Article 22 and any applicable exception and safeguards.
 - Where human review is required, the reviewer must have authority, competence, sufficient information and adequate time to genuinely reconsider the outcome.
-- Customers must receive clear information and a practical route to exercise applicable rights, request intervention or contest a decision.
+- Customers must receive clear information and a practical route to exercise applicable rights, request human intervention or contest a decision.
 - Decisions must be consistent, proportionate, explainable in plain language and supported by documented criteria.
 
 ## 4. Rule and data governance
