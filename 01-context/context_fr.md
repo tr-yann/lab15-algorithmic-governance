@@ -1,24 +1,23 @@
-﻿[Read in English](context_en.md) | Version Française
+# Contexte : décisions de crédit automatisées fondées sur des règles
 
-# Contexte : Déploiement d'un Système de Décision Automatisé
+## Scénario
+FinBank envisage d'acquérir un moteur de règles tiers pour certaines étapes de son parcours de crédit à la consommation. Le moteur applique des critères d'éligibilité documentés, des seuils de solvabilité et des tables de décision. Il peut recommander un résultat à un analyste crédit ou, pour des cas à faible impact strictement définis, exécuter une décision préalablement approuvée. Il applique des règles déterministes et des tables de décision documentées.
 
-## Le Scénario
-"FinBank" souhaite déployer un système automatisé sur son portail client pour répondre aux questions sur les soldes de comptes, les demandes de prêt et l'historique des transactions. Le système utilise l'apprentissage automatique pour analyser la demande du client et générer une réponse. Le système est fourni par un fournisseur SaaS basé aux États-Unis.
+## Principaux risques
+1. **Droits fondamentaux et traitement des clients :** des règles incorrectes, opaques ou discriminatoires peuvent conduire à des refus injustifiés ou à des conditions incohérentes.
+2. **Protection des données :** l'établissement doit identifier la base juridique, les finalités, les catégories de données, les durées de conservation, les sources et les rôles de responsable/sous-traitant. Une AIPD peut être nécessaire.
+3. **Décisions automatisées :** lorsqu'une décision repose exclusivement sur un traitement automatisé et produit des effets juridiques ou affecte significativement une personne, les restrictions et garanties de l'article 22 du RGPD doivent être évaluées.
+4. **Risque opérationnel et sécurité :** modification non autorisée des règles, données obsolètes, abus d'API, privilèges excessifs, journaux insuffisants ou indisponibilité du fournisseur peuvent fausser les décisions.
 
-## Les Risques
-1. **Risque Réglementaire (EU AI Act) :** Ce système est-il qualifié de "Haut Risque" au titre du nouveau règlement européen sur l'IA ? Si oui, il nécessite une stricte supervision humaine, de la transparence et un enregistrement dans la base de données de l'UE.
-2. **Risque pour la Vie Privée (RGPD) :** Le système traite des données personnelles (PII) des clients. Où sont stockées les données ? Sont-elles utilisées pour entraîner le modèle de fondation du fournisseur ?
-3. **Risque de Sécurité :** Les attaques par injection de prompt. Un utilisateur malveillant pourrait tromper le système pour qu'il révèle les données financières d'un autre client.
+## Contraintes de gouvernance et de conformité
+- Principes du RGPD, droits des personnes et garanties de l'article 22 lorsqu'il s'applique.
+- Exigences applicables en matière de crédit à la consommation, d'égalité, de non-discrimination et de conduite des affaires dans chaque juridiction.
+- Orientations et attentes prudentielles pertinentes concernant l'octroi de prêts, l'évaluation de la solvabilité et la gouvernance, lorsqu'elles s'appliquent.
+- Contrôles contractuels relatifs au traitement, à la sécurité, aux audits, aux sous-traitants, aux incidents, à la continuité et à la réversibilité.
 
-## Contraintes Réglementaires et de Conformité
-- **EU AI Act (2024) :** La référence mondiale pour la réglementation algorithmique.
-- **NIST AI RMF 1.0 :** Le cadre américain de gestion des risques des systèmes automatisés.
-- **ISO/IEC 42001:2023 :** La norme pour les Systèmes de Management de la prise de décision automatisée.
-- **RGPD Article 22 :** Prise de décision individuelle automatisée (l'utilisateur a le droit de ne pas être soumis à une décision purement automatisée).
-
-## Critères de Succès
-1. **Classification :** Une classification claire et défendable du système automatisé au titre de l'EU AI Act.
-2. **Diligence Raisonnable du Fournisseur :** Une évaluation complétée de la gouvernance du fournisseur.
-3. **Contrôles Techniques :** Des exigences pour les défenses contre l'injection de prompt et l'anonymisation des données.
-4. **Gouvernance :** Une politique d'entreprise définissant ce que les employés sont autorisés à faire avec les outils génératifs publics.
-
+## Critères de réussite
+1. Classification juridique et analyse des risques documentées pour chaque type de décision.
+2. Évaluation complète du fournisseur avec preuves et responsables identifiés.
+3. Traçabilité des versions de règles, données d'entrée, résultats, dérogations et approbations.
+4. Revue humaine, explication et mécanisme de contestation adaptés à la décision.
+5. Procédures de retour arrière, de gestion des incidents et de réparation testées.

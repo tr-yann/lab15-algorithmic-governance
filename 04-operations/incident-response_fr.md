@@ -1,26 +1,33 @@
-﻿[Read in English](incident-response_en.md) | Version Française
+# Procédure de réponse aux incidents d'un système de décision automatisée
 
-# Playbook de Réponse aux Incidents Algorithmiques
+## 1. Scénario
+Une nouvelle version du moteur de règles provoque une hausse importante des refus de crédit pour un segment de clientèle défini. Le premier triage révèle une modification du seuil de solvabilité et un possible défaut de correspondance des données sources.
 
-## 1. Le Scénario
-Le système automatisé de prêt de FinBank commence soudainement à rejeter un nombre disproportionné de demandes de prêt provenant d'un groupe démographique spécifique. Un client se plaint sur les réseaux sociaux et le problème devient viral.
+## 2. Détection et triage
+1. Détecter les variations inhabituelles des taux d'acceptation/refus, réclamations, dérogations, erreurs de qualité des données ou écarts par rapport aux seuils approuvés.
+2. Ouvrir un dossier d'incident ; désigner un responsable d'incident, un responsable Risques de crédit, le DPO et un contact Juridique.
+3. Identifier les versions de règles, fenêtres de déploiement, sources de données et populations de clients concernées.
+4. Si un préjudice client ou un impact systémique est plausible, suspendre la règle concernée ou orienter les dossiers affectés vers une revue humaine qualifiée. Préserver le service lorsque cela reste sûr.
 
-## 2. Phase 1 : Détection et Triage
-1. **Identifier l'Anomalie :** L'équipe de surveillance remarque un pic de refus de prêts et une baisse de la satisfaction client (CSAT) pour une région spécifique.
-2. **Isoler le Système :** Ne pas éteindre tout le système de prêt (cela paralyserait l'activité). Au lieu de cela, basculer le système en "Mode de Révision Humaine" (un humain doit approuver chaque refus).
-3. **Préserver les Logs :** Prendre un instantané des logs du système et des résultats des décisions des 30 derniers jours. Ne pas écraser la base de données.
+## 3. Enquête et conservation des preuves
+1. Préserver des copies intègres des versions de règles, approbations, provenance des données, traces de décision, journaux système et enregistrements de déploiement.
+2. Comparer la version concernée à la dernière version approuvée et reproduire des résultats représentatifs.
+3. Vérifier les correspondances de données sources, paramètres de seuil, journaux d'accès, changements non autorisés et activités du fournisseur.
+4. Évaluer l'ampleur de l'impact, le préjudice client, les écarts de résultats, les implications en matière de données personnelles et toute violation de données.
+5. Ne pas écraser ni corriger silencieusement les historiques de décision.
 
-## 3. Phase 2 : Investigation
-1. **Vérifier le Pipeline de Données :** Le fournisseur a-t-il mis à jour le modèle sous-jacent ? Un flux de données récent a-t-il provoqué un changement dans la distribution des données (Data Drift) ?
-2. **Auditer le Biais :** Exécuter les métriques d'équité sur les transactions récentes. Le modèle viole-t-il le seuil "Equalized Odds" ?
-3. **Impliquer le Fournisseur :** Escalader le problème à TechNova AI. Exiger une explication de tout changement récent du modèle.
+## 4. Confinement et reprise
+1. Revenir au dernier jeu de règles validé ou désactiver le parcours décisionnel concerné.
+2. Imposer une revue humaine documentée pour les demandes affectées et les décisions ayant un impact significatif.
+3. Corriger le défaut de données ou de règles par une approbation à deux personnes et des tests de non-régression.
+4. Réexaminer les dossiers affectés lorsque cela est licite et approprié ; informer et réparer les préjudices clients par les canaux approuvés.
+5. Reprendre l'automatisation uniquement après validation indépendante et approbation des Risques de crédit, de la Conformité et du responsable métier.
 
-## 4. Phase 3 : Remédiation
-1. **Rollback :** Si le fournisseur a publié une nouvelle version du modèle récemment, revenir à la version précédente et stable.
-2. **Réentraînement :** Si le problème est dû au Data Drift, le fournisseur doit réentraîner le modèle sur un ensemble de données équilibré et représentatif.
-3. **Remédiation Client :** Identifier tous les clients qui ont été injustement rejetés pendant la fenêtre de l'incident. Les contacter, s'excuser et réviser manuellement leurs demandes.
+## 5. Réponse réglementaire et client
+- Évaluer séparément les obligations de notification d'une violation de données personnelles au titre du RGPD et les droits/garanties de l'article 22.
+- Fournir aux personnes concernées une information claire et l'accès aux mécanismes applicables de revue ou de contestation.
+- Évaluer les obligations de déclaration aux superviseurs financiers et autorités de protection des consommateurs selon la juridiction, l'agrément et les seuils de matérialité.
+- Documenter les décisions, justifications, notifications, résultats clients et enseignements.
 
-## 5. Phase 4 : Déclaration Réglementaire
-- **RGPD Article 22 :** La banque doit notifier le DPO. Si la décision automatisée a causé un préjudice financier, le client a le droit d'exiger une révision humaine.
-- **EU AI Act :** Si l'incident a causé un préjudice aux droits fondamentaux, il doit être signalé à l'autorité nationale de surveillance du marché.
-
+## 6. Critères de clôture
+L'incident ne peut être clôturé qu'après documentation de la cause racine, rapprochement de la population affectée, suivi des mesures de réparation, nouveaux tests des contrôles, acceptation du risque résiduel par un responsable habilité et attribution d'échéances aux actions post-incident.

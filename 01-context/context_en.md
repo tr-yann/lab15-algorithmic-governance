@@ -1,24 +1,23 @@
-﻿[Lire en Français](context_fr.md) | English Version
+# Context: Rules-Based Automated Credit Decisions
 
-# Context: Automated Decision System Deployment
+## Scenario
+FinBank intends to procure a third-party rules engine for parts of its consumer-credit journey. The engine applies documented eligibility criteria, affordability thresholds and decision tables. It may recommend an outcome to a credit officer or, for narrowly defined low-impact cases, execute a pre-approved decision. It applies deterministic rules and documented decision tables.
 
-## The Scenario
-"FinBank" wants to deploy an automated system on its customer portal to answer questions about account balances, loan applications, and transaction history. The system uses machine learning to analyze the customer's request and generate a response. The system is provided by a US-based SaaS vendor.
+## Principal Risks
+1. **Fundamental rights and customer treatment:** Incorrect, opaque or discriminatory rules may unfairly deny access to credit or apply inconsistent terms.
+2. **Data protection:** The institution must identify the lawful basis, purposes, data categories, retention periods, data sources and controller/processor roles. A DPIA may be required.
+3. **Automated decisions:** Where a decision is based solely on automated processing and produces legal or similarly significant effects, GDPR Article 22 restrictions and safeguards must be assessed.
+4. **Operational and security risk:** Unauthorised rule changes, stale data, API abuse, excessive privileges, weak audit trails or supplier outages may corrupt decisions.
 
-## The Risks
-1. **Regulatory Risk (EU AI Act):** Does this system qualify as "High-Risk" under the new European AI Act? If so, it requires strict human oversight, transparency, and registration in the EU database.
-2. **Privacy Risk (GDPR):** The system processes customer PII. Where is the data stored? Is it being used to train the vendor's foundation model?
-3. **Security Risk:** Prompt injection attacks. A malicious user could trick the system into revealing another customer's financial data.
-
-## Regulatory and Compliance Constraints
-- **EU AI Act (2024):** The global benchmark for algorithmic regulation.
-- **NIST AI RMF 1.0:** The US framework for risk management of automated systems.
-- **ISO/IEC 42001:2023:** The standard for Management Systems for automated decision-making.
-- **GDPR Article 22:** Automated individual decision-making (the user has the right not to be subject to a purely automated decision).
+## Governance and Compliance Constraints
+- GDPR principles, data-subject rights and Article 22 safeguards where applicable.
+- Applicable consumer-credit, equality, anti-discrimination and conduct-of-business requirements in each operating jurisdiction.
+- EBA guidance and supervisory expectations relevant to loan origination, creditworthiness assessment and governance, where applicable.
+- Contractual controls for processing, security, audit rights, subprocessors, incidents, business continuity and exit.
 
 ## Success Criteria
-1. **Classification:** A clear, defensible classification of the automated system under the EU AI Act.
-2. **Vendor Due Diligence:** A completed assessment of the vendor's governance.
-3. **Technical Controls:** Requirements for prompt injection defenses and data anonymization.
-4. **Governance:** A corporate policy defining what employees are allowed to do with public generative tools.
-
+1. A documented legal and risk classification for each decision type.
+2. A complete supplier assessment with evidence and accountable owners.
+3. Traceable rule versions, decision inputs, outputs, overrides and approvals.
+4. Human review, explanation and contest mechanisms appropriate to the decision.
+5. Tested rollback, incident handling and customer-remediation procedures.

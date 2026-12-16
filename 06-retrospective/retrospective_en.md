@@ -1,16 +1,17 @@
-﻿[Lire en Français](retrospective_fr.md) | English Version
-
 # Retrospective: Lab 15
 
 ## What Worked Well
-- **Risk Classification:** The EU AI Act classification was the most critical step. By determining that the loan chatbot is "High-Risk," we unlocked a whole set of mandatory controls (human oversight, logging, transparency) that would otherwise have been missed.
-- **Vendor Assessment:** The questionnaire proved that you cannot just trust the vendor's marketing. You need to ask hard technical questions about data siloing, prompt injection defenses, and bias testing.
+- **Decision traceability:** The rule catalogue, version history and decision trace make it possible to reconstruct why a customer received a particular outcome.
+- **Control ownership:** Assigning clear responsibilities to Credit Risk, Legal, Compliance, the DPO and Security prevents the supplier from becoming the de facto decision owner.
+- **Customer safeguards:** Human review, explanation and contest routes are treated as operational controls rather than policy statements alone.
 
-## What I Would Do Differently
-- **Continuous Monitoring:** I would add a section on "Model Monitoring." In production, the bank needs a dashboard to track model drift and fairness metrics daily, not just during an incident.
-- **User Education:** I would include a communication plan for customers. Customers need to know they are talking to a bot, and they need to understand their rights under GDPR Article 22.
+## What I Would Improve
+- **Outcome monitoring:** Establish a baseline for approval/refusal rates, overrides, complaints, appeals and data-quality defects. Analyse relevant customer groups lawfully and proportionately.
+- **Change assurance:** Require regression tests, independent approval and staged rollout for material changes to decision rules or thresholds.
+- **Operational readiness:** Exercise the kill switch, rollback, customer remediation and supplier escalation procedures before production.
 
 ## Residual Risks
-- **Black Box Models:** Even with model cards, some foundation models are "black boxes." We may never fully understand why the algorithm made a specific decision. We mitigate this by enforcing human review for high-impact decisions.
-- **Regulatory Evolution:** The EU AI Act is new, and the put in placeing standards (ISO 42001) are still maturing. The policy will need to be updated as regulators issue new guidance.
-
+- **Rule complexity:** Interacting rules and exceptions can create outcomes that are difficult for staff and customers to understand. Maintain a simplified decision rationale and periodic rule rationalisation.
+- **Data quality:** Incorrect or stale source data may produce unfair outcomes even where the rule logic is correct. Establish data ownership, reconciliation and correction paths.
+- **Supplier dependency:** A supplier outage or loss of support may disrupt credit decisions. Maintain tested continuity, data portability and exit arrangements.
+- **Legal interpretation:** Article 22 applicability depends on the actual decision process and its effects. Obtain jurisdiction-specific legal review rather than relying on a generic technology classification.
