@@ -5,10 +5,10 @@ Chaque cas d'usage doit être classé selon ses effets réels, et non selon l'é
 
 | Niveau | Type de décision | Socle de gouvernance |
 | --- | --- | --- |
-| 1 — Administratif | Routage, vérification de complétude, prise de rendez-vous | Contrôle d'accès, vérification de l'exactitude, journalisation et correction manuelle |
-| 2 — Matériel avec revue | Recommandation d'éligibilité ou indicateur de solvabilité examiné par un agent habilité avant décision | Règles approuvées, justification documentée, compétence du réviseur, journal des dérogations et tests périodiques des résultats |
-| 3 — Décision automatisée significative | Décision exclusivement automatisée pouvant produire des effets juridiques ou similaires importants pour une personne | Analyse juridique au titre de l'article 22 du RGPD, examen des exceptions et garanties, information compréhensible, intervention humaine lorsque requise et procédure de contestation |
-| 4 — Critique / systémique | Modification de règles ou défaut de données susceptible d'affecter une population importante ou de créer une inégalité systémique | Approbation formelle des changements, tests indépendants, déploiement progressif, arrêt d'urgence, retour arrière et acceptation du risque par la direction compétente |
+| 1 : Administratif | Routage, vérification de complétude, prise de rendez-vous | Contrôle d'accès, vérification de l'exactitude, journalisation et correction manuelle |
+| 2 : Matériel avec revue | Recommandation d'éligibilité ou indicateur de solvabilité examiné par un agent habilité avant décision | Règles approuvées, justification documentée, compétence du réviseur, journal des dérogations et tests périodiques des résultats |
+| 3 : Décision automatisée significative | Décision exclusivement automatisée pouvant produire des effets juridiques ou similaires importants pour une personne | Analyse juridique au titre de l'article 22 du RGPD, examen des exceptions et garanties, information compréhensible, intervention humaine lorsque requise et procédure de contestation |
+| 4 : Critique / systémique | Modification de règles ou défaut de données susceptible d'affecter une population importante ou de créer une inégalité systémique | Approbation formelle des changements, tests indépendants, déploiement progressif, arrêt d'urgence, retour arrière et acceptation du risque par la direction compétente |
 
 ## 2. Évaluation de FinBank
 - **Fonction :** appliquer des règles d'éligibilité et de solvabilité aux demandes de crédit à la consommation.
