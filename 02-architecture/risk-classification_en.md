@@ -5,10 +5,10 @@ Classify each use case by its actual effect, not by the technology label.
 
 | Tier | Decision type | Governance baseline |
 | --- | --- | --- |
-| 1 — Administrative | Routing, document completeness checks, appointment scheduling | Access control, accuracy checks, audit logging and manual correction |
-| 2 — Material but reviewable | Eligibility recommendation or affordability flag reviewed by an authorised officer before decision | Approved rules, documented rationale, reviewer competence, override logging and periodic outcome testing |
-| 3 — Significant automated decision | Solely automated decision that may produce legal or similarly significant effects for an individual | Legal assessment under GDPR Article 22, applicable exception analysis, safeguards, meaningful information, human intervention where required and contest process |
-| 4 — Critical / systemic | A rules change or data defect may affect a large customer population or create systemic unfairness | Formal change approval, independent testing, staged deployment, kill switch, rollback and executive risk acceptance |
+| 1 : Administrative | Routing, document completeness checks, appointment scheduling | Access control, accuracy checks, audit logging and manual correction |
+| 2 : Material but reviewable | Eligibility recommendation or affordability flag reviewed by an authorised officer before decision | Approved rules, documented rationale, reviewer competence, override logging and periodic outcome testing |
+| 3 : Significant automated decision | Solely automated decision that may produce legal or similarly significant effects for an individual | Legal assessment under GDPR Article 22, applicable exception analysis, safeguards, meaningful information, human intervention where required and contest process |
+| 4 : Critical / systemic | A rules change or data defect may affect a large customer population or create systemic unfairness | Formal change approval, independent testing, staged deployment, kill switch, rollback and executive risk acceptance |
 
 ## 2. FinBank assessment
 - **Function:** Apply eligibility and affordability rules to consumer-credit applications.
