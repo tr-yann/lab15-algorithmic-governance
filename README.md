@@ -43,6 +43,6 @@ Un établissement financier envisage de recourir à un système tiers fondé sur
 
 </details>
 
-## AI-enabled threat and resilience assurance / Assurance des menaces et de la résilience
+## Threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [AI-enabled threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
+- [Threat and resilience assurance (EN/FR)](docs/AI_ENABLED_THREAT_RESILIENCE_EN_FR.md)
