@@ -7,3 +7,11 @@ Assess how compromised or manipulated inputs, excessive privileges, unauthorised
 Conserver ce laboratoire dans le périmètre des systèmes décisionnels déterministes et des règles automatisées. Ne pas le requalifier en gouvernance IA/ML. Ajouter un inventaire des règles et workflows, le propriétaire métier, la finalité, les entrées, seuils, versions, cas de test, exceptions, contrôle humain, recours, journal d'audit et retour arrière.
 
 Évaluer les entrées manipulées, privilèges excessifs, modifications non autorisées et dépendances indisponibles. Suivre les erreurs et dérogations. N'appliquer les garanties juridiques que lorsque le traitement et la juridiction les déclenchent ; l'article 22 du RGPD ne concerne pas automatiquement tout workflow.
+
+## Deterministic workflow assurance | EN / FR
+
+### English
+Maintain a register of rules, owner, purpose, input sources, thresholds, version, test coverage, override authority, human review, appeal route and rollback. Test manipulated inputs, unauthorised rule changes, unavailable dependencies and incorrect outcomes. Apply legal requirements only when the processing and jurisdiction meet their conditions.
+
+### Français
+Tenir un registre des règles, responsables, finalités, sources d'entrée, seuils, versions, couverture de tests, autorité de dérogation, revue humaine, recours et retour arrière. Tester les entrées manipulées, changements non autorisés, dépendances indisponibles et résultats erronés. Appliquer les exigences juridiques uniquement lorsque le traitement et la juridiction remplissent leurs conditions.
