@@ -1,5 +1,9 @@
 # Lab 15: Algorithmic Governance and Automated Decision Systems
 
+[English](#english-version) | [Français](#french-version)
+
+<a id="english-version"></a>
+
 English Version (Scroll down for French Version)
 
 ## Business Problem
@@ -23,6 +27,7 @@ A financial institution plans to procure a third-party, rules-based system to su
 <details>
 <summary><b>Version française</b></summary>
 
+<a id="french-version"></a>
 # Lab 15 : Gouvernance Algorithmique et Systèmes de Décision Automatisée
 
 ## Problématique métier
