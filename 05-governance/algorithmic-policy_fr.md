@@ -1,7 +1,7 @@
-# Politique d'entreprise relative aux systèmes de décision automatisée
+# Politique d'entreprise relative aux systèmes de décision déterministes
 
 ## 1. Objet et périmètre
-Cette politique encadre la conception, l'acquisition, la configuration et l'utilisation de systèmes de décision automatisée ayant un effet sur les clients, les salariés ou d'autres personnes. Elle s'applique aux responsables métier, Risques de crédit, Conformité, Juridique, DPO, IT, Sécurité et fournisseurs tiers.
+Cette politique encadre la conception, l'acquisition, la configuration et l'utilisation de systèmes de décision déterministes appliquant des règles, seuils et tables de décision explicitement définis, susceptibles d'affecter les clients, les salariés ou d'autres personnes. Elle s'applique aux responsables métier, Risques de crédit, Conformité, Juridique, DPO, IT, Sécurité et fournisseurs tiers. Le périmètre exclut les fonctionnalités décisionnelles statistiques ou adaptatives.
 
 ## 2. Responsabilités
 - Chaque cas d'usage dispose d'un responsable métier et d'un propriétaire de risque identifiés.
