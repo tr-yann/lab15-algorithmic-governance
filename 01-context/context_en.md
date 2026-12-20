@@ -21,3 +21,6 @@ FinBank intends to procure a third-party rules engine for parts of its consumer-
 3. Traceable rule versions, decision inputs, outputs, overrides and approvals.
 4. Human review, explanation and contest mechanisms appropriate to the decision.
 5. Tested rollback, incident handling and customer-remediation procedures.
+
+
+FinBank is a fictional case-study organisation. The scenario and decision records are illustrative and do not evidence a deployed credit-decision service, a real customer outcome or legal approval.
