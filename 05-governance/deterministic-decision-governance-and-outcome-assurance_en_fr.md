@@ -1,6 +1,6 @@
 # Deterministic decision governance and outcome assurance
 
-**Scope:** This lab concerns deterministic, rules-based decision systems. It does not cover artificial intelligence or machine learning. The scenario and templates are illustrative, not evidence of a deployed credit decision system or legal approval.
+**Scope:** This lab focuses exclusively on deterministic, rules-based processes, without probabilistic or adaptive decision functionality. The scenario and templates are illustrative, not evidence of a deployed credit decision system or legal approval.
 
 ## Governance principles
 A named business owner is accountable for the decision service and its outcomes. The rule owner maintains the approved rule set; technology operations controls deployment; compliance and privacy advise on obligations; independent assurance challenges design and operation. Human review must be meaningful, appropriately skilled and empowered to change an outcome.
@@ -42,7 +42,7 @@ This framework does not determine legal compliance. Applicability of GDPR Articl
 
 # Gouvernance des décisions déterministes et assurance des résultats
 
-**Périmètre :** ce laboratoire porte sur des systèmes décisionnels déterministes fondés sur des règles. Il ne traite ni d'intelligence artificielle ni d'apprentissage automatique. Le scénario et les modèles sont illustratifs et ne prouvent ni le déploiement d'un système de décision de crédit ni une validation juridique.
+**Périmètre :** ce laboratoire porte exclusivement sur des processus déterministes fondés sur des règles, sans fonctionnalité décisionnelle probabiliste ou adaptative. Le scénario et les modèles sont illustratifs et ne prouvent ni le déploiement d'un système de décision de crédit ni une validation juridique.
 
 ## Principes de gouvernance
 Un propriétaire métier nommé est responsable du service décisionnel et de ses résultats. Le propriétaire des règles maintient le référentiel approuvé ; les opérations IT maîtrisent les déploiements ; conformité et protection des données conseillent sur les obligations ; l'assurance indépendante examine la conception et le fonctionnement. Le contrôle humain doit être réel, confié à des personnes compétentes et leur permettre de modifier une décision.
