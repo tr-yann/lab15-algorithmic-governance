@@ -1,7 +1,7 @@
-# Corporate Policy on Automated Decision Systems
+# Corporate Policy on Deterministic Decision Systems
 
 ## 1. Purpose and scope
-This policy governs the design, procurement, configuration and use of automated decision systems that affect customers, employees or other individuals. It applies to business owners, Credit Risk, Compliance, Legal, the DPO, IT, Security and third-party suppliers.
+This policy governs the design, procurement, configuration and use of deterministic decision systems that apply explicitly defined rules, thresholds and decision tables and may affect customers, employees or other individuals. It applies to business owners, Credit Risk, Compliance, Legal, the DPO, IT, Security and third-party suppliers. The scope excludes statistical or adaptive decision functionality.
 
 ## 2. Accountability
 - Each use case must have a named business owner and an accountable risk owner.
