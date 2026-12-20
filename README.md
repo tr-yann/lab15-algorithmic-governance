@@ -51,3 +51,8 @@ Un établissement financier envisage de recourir à un système tiers fondé sur
 ## Threat and resilience assurance / Assurance des menaces et de la résilience
 
 - [Threat and resilience assurance (EN/FR)](docs/DETERMINISTIC_DECISION_ASSURANCE_EN_FR.md)
+
+
+## Decision governance and outcome assurance / Gouvernance décisionnelle et assurance des résultats
+
+- [Deterministic decision governance (EN/FR)](05-governance/deterministic-decision-governance-and-outcome-assurance_en_fr.md)
