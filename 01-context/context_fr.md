@@ -21,3 +21,6 @@ FinBank envisage d'acquérir un moteur de règles tiers pour certaines étapes d
 3. Traçabilité des versions de règles, données d'entrée, résultats, dérogations et approbations.
 4. Revue humaine, explication et mécanisme de contestation adaptés à la décision.
 5. Procédures de retour arrière, de gestion des incidents et de réparation testées.
+
+
+FinBank est une organisation fictive utilisée pour l'étude de cas. Le scénario et les enregistrements de décision sont illustratifs et ne prouvent ni le déploiement d'un service de décision de crédit, ni un résultat concernant un client réel, ni une validation juridique.
