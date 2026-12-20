@@ -1,4 +1,4 @@
-# Lab 15: Algorithmic Governance and Automated Decision Systems
+# Lab 15: Deterministic Decision Governance
 
 [English](#english-version) | [Français](#french-version)
 
@@ -7,7 +7,7 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-A financial institution plans to procure a third-party, rules-based system to support or automate selected customer credit decisions. The CISO, DPO, Compliance and Credit Risk functions must assess the decision logic, legal basis, customer safeguards, data protection, security and supplier controls before deployment.
+A financial institution plans to procure a third-party system based exclusively on deterministic rules and decision tables to support selected customer credit decisions. The CISO, DPO, Compliance and Credit Risk functions must assess the decision logic, legal basis, customer safeguards, data protection, security and supplier controls before deployment. The scope is limited to explicitly defined rules and their controlled execution.
 
 ## Key Features
 - **Decision Classification:** Identify decisions with legal or similarly significant effects and determine whether GDPR Article 22 applies.
@@ -28,10 +28,10 @@ A financial institution plans to procure a third-party, rules-based system to su
 <summary><b>Version française</b></summary>
 
 <a id="french-version"></a>
-# Lab 15 : Gouvernance Algorithmique et Systèmes de Décision Automatisée
+# Lab 15 : Gouvernance des décisions déterministes
 
 ## Problématique métier
-Un établissement financier envisage de recourir à un système tiers fondé sur des règles déterministes afin d'assister ou d'automatiser certaines décisions de crédit. Le RSSI, le DPO, la Conformité et la Direction des Risques doivent évaluer la logique décisionnelle, la base juridique, les garanties offertes aux clients, la protection des données, la sécurité et les contrôles du fournisseur avant tout déploiement.
+Un établissement financier envisage de recourir à un système tiers reposant exclusivement sur des règles déterministes et des tables de décision afin d'assister certaines décisions de crédit. Le RSSI, le DPO, la Conformité et la Direction des Risques doivent évaluer la logique décisionnelle, la base juridique, les garanties offertes aux clients, la protection des données, la sécurité et les contrôles du fournisseur avant tout déploiement. Le périmètre est limité à des règles explicitement définies et à leur exécution maîtrisée.
 
 ## Fonctionnalités clés
 - **Classification des décisions :** Identifier les décisions produisant des effets juridiques ou significatifs et déterminer l'applicabilité de l'article 22 du RGPD.
