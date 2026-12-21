@@ -56,3 +56,10 @@ Un établissement financier envisage de recourir à un système tiers reposant e
 ## Decision governance and outcome assurance / Gouvernance décisionnelle et assurance des résultats
 
 - [Deterministic decision governance (EN/FR)](05-governance/deterministic-decision-governance-and-outcome-assurance_en_fr.md)
+
+
+## Scenario status / Statut du scénario
+
+The financial institution, supplier, decision rules and customer outcomes are fictional. The materials describe a governance design for a proposed deterministic rules-based system; they do not describe a deployed credit decision service or actual customer outcomes.
+
+L’établissement financier, le fournisseur, les règles de décision et les résultats clients sont fictifs. Les documents décrivent une conception de gouvernance pour un système déterministe à règles envisagé ; ils ne décrivent ni un service de décision de crédit déployé ni des résultats clients réels.
