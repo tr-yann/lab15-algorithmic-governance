@@ -53,7 +53,7 @@ def _validate_policy(policy: dict[str, Any]) -> None:
             raise ValueError(f"Rule {rule_id}: priority must be an integer.")
         if not isinstance(rule.get("mandatory"), bool):
             raise ValueError(f"Rule {rule_id}: mandatory must be boolean.")
-        if rule.get("outcome") not in OUTCOMES:
+        if not isinstance(rule.get("outcome"), str) or rule.get("outcome") not in OUTCOMES:
             raise ValueError(f"Rule {rule_id}: unsupported outcome.")
         conditions = rule.get("conditions")
         if not isinstance(conditions, dict) or not conditions:
@@ -99,6 +99,16 @@ def evaluate_decision(
         outcome = "REVIEW"
         reason = "NO_RULE_MATCH_DEFAULT_REVIEW"
         selected_ids = []
+    elif mandatory:
+        mandatory_outcomes = {item["outcome"] for item in mandatory}
+        if len(mandatory_outcomes) > 1:
+            outcome = "REVIEW"
+            reason = "CONFLICTING_MANDATORY_RULES_DEFAULT_REVIEW"
+            conflict = True
+        else:
+            outcome = next(iter(mandatory_outcomes))
+            reason = "MANDATORY_RULE"
+        selected_ids = sorted(item["rule_id"] for item in mandatory)
     else:
         highest = max(item["priority"] for item in selected)
         finalists = sorted((item for item in selected if item["priority"] == highest), key=lambda x: x["rule_id"])
@@ -109,7 +119,7 @@ def evaluate_decision(
             conflict = True
         else:
             outcome = next(iter(outcomes))
-            reason = "MANDATORY_RULE" if mandatory else "HIGHEST_PRIORITY_RULE"
+            reason = "HIGHEST_PRIORITY_RULE"
         selected_ids = [item["rule_id"] for item in finalists]
 
     override_record = None
@@ -119,7 +129,7 @@ def evaluate_decision(
         required = ("actor", "approver", "reason", "timestamp", "expires_at", "outcome")
         if any(not isinstance(override.get(key), str) or not override[key].strip() for key in required):
             raise ValueError("override requires actor, approver, reason, timestamp, expires_at and outcome.")
-        if override["outcome"] not in OUTCOMES:
+        if not isinstance(override["outcome"], str) or override["outcome"] not in OUTCOMES:
             raise ValueError("override outcome is unsupported.")
         override_time = _timestamp(override["timestamp"], "override.timestamp")
         expiry = _timestamp(override["expires_at"], "override.expires_at")
