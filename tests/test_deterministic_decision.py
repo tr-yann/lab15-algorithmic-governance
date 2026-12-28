@@ -107,3 +107,22 @@ def test_rule_conditions_cannot_use_expression_objects():
     policy = {**POLICY, "rules": [{**POLICY["rules"][0], "conditions": {"score": {"gte": 5}}}]}
     with pytest.raises(ValueError, match="exact scalar equality"):
         evaluate_decision(policy, CASE)
+
+
+def test_conflicting_mandatory_rules_default_to_review_regardless_of_priority():
+    policy = {**POLICY, "rules": [
+        {"id": "MANDATORY-REJECT", "priority": 100, "mandatory": True,
+         "conditions": {"x": 1}, "outcome": "REJECT", "rationale": "Mandatory stop."},
+        {"id": "MANDATORY-APPROVE", "priority": 10, "mandatory": True,
+         "conditions": {"x": 1}, "outcome": "APPROVE", "rationale": "Conflicting mandatory rule."},
+    ]}
+    result = evaluate_decision(policy, {**CASE, "facts": {"x": 1}})
+    assert result["decision"] == "REVIEW"
+    assert result["decision_reason"] == "CONFLICTING_MANDATORY_RULES_DEFAULT_REVIEW"
+    assert result["conflict_detected"] is True
+
+
+def test_rejects_non_string_outcome_types():
+    policy = {**POLICY, "rules": [{**POLICY["rules"][0], "outcome": ["APPROVE"]}]}
+    with pytest.raises(ValueError, match="unsupported outcome"):
+        evaluate_decision(policy, CASE)
