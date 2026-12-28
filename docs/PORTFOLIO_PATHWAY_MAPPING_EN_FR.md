@@ -22,7 +22,7 @@ Deterministic rule-based governance artefacts, explicit decision criteria, trace
 
 ## Assurance boundaries / Limites d'assurance
 
-Strictly excludes AI, machine learning, LLMs, statistical learning and model-based decision systems. No legal conclusion is inferred from a rule implementation.
+The scope is limited to explicit deterministic business rules, documented criteria, review rights and traceable changes. No legal conclusion is inferred from a rule implementation.
 
 Portfolio artefacts are not prior client engagements, production deployments, certifications, academic credits or completed empirical research unless separately evidenced. Synthetic fixtures, simulations and desk research must remain labelled.
 
