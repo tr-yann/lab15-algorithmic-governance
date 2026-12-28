@@ -1,4 +1,4 @@
-# lab15-algorithmic-governance — Dual-door pathway application / Application aux parcours des deux portes
+# lab15-algorithmic-governance - Dual-door pathway application / Application aux parcours des deux portes
 
 **Identity / Identité:** A and B co-primary; deterministic rules only.
 
