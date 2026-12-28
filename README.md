@@ -15,6 +15,11 @@ A financial institution plans to procure a third-party system based exclusively 
 - **Vendor Assessment:** Review rule transparency, version control, test evidence, audit trails, data handling, resilience and subcontractors.
 - **Incident Response:** Detect harmful outcomes, suspend affected rules, route cases to human review and remediate impacted customers.
 
+## Advanced implementation / Implémentation avancée
+
+- [Deterministic decision trace and override assurance (EN/FR)](05-governance/deterministic-decision-trace-assurance_en_fr.md)
+- Deterministic rules engine and automated tests: `03-implementation/deterministic_decision.py`, `tests/test_deterministic_decision.py`.
+
 ## Repository Structure
 - `01-context/`: Business scenario and control objectives.
 - `02-architecture/`: Decision-risk classification and governance design.
