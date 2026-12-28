@@ -12,7 +12,7 @@ Governance of explicit deterministic business rules, decision rights, rule trace
 |---|---|---|
 | EMP | **Primary** | IT governance, internal-control and compliance leadership case: rule ownership, traceability, audit logs, review and challenge. |
 | CONSULT | **Primary** | Review of deterministic business-rule processes: rule inventory, decision rights, control testing, change governance and evidence pack. |
-| PHD | **Primary** | Non-AI research direction on accountability, contestability and procedural fairness in explicit-rule administrative or organisational decisions. |
+| PHD | **Primary** | Research direction on accountability, contestability and procedural fairness in explicit-rule administrative or organisational decisions. |
 | INST | **Primary** | Transparent institutional decision processes, documented criteria, review mechanisms and procedural accountability. |
 | ENTERPRISE | **Supporting** | Auditable business rules, operational control design and governance of repeatable decisions. |
 
