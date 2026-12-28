@@ -21,7 +21,7 @@
 - Research note only where question, sources, methodology and ethics are defensible / Note de recherche uniquement si question, sources, méthode et éthique sont défendables.
 
 ## Boundaries / Limites
-Strictly exclude AI, machine learning, LLMs and model-based decision systems. Keep scope deterministic and rule-based.
+Keep the scope strictly deterministic and rule-based. Statistical learning, generative systems and model-based decision processes are outside this repository's scope.
 
 Do not present portfolio artefacts as prior client delivery, production deployment, certification, academic credit or completed empirical research unless evidenced. Label synthetic data, simulations and desk research. / Ne pas présenter les artefacts comme des missions client, déploiements en production, certifications, crédits académiques ou recherches empiriques achevées sans preuves. Identifier les données synthétiques, simulations et recherches documentaires.
 
