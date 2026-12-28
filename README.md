@@ -17,7 +17,7 @@ A financial institution plans to procure a third-party system based exclusively 
 
 ## Advanced implementation / Implémentation avancée
 
-- [Deterministic decision trace and override assurance (EN/FR)](05-governance/deterministic-decision-trace-assurance_en_fr.md)
+- [Deterministic decision trace and override assurance (EN/FR)](05-governance/deterministic-decision-trace-assurance.en-fr.md)
 - Deterministic rules engine and automated tests: `03-implementation/deterministic_decision.py`, `tests/test_deterministic_decision.py`.
 
 ## Repository Structure
@@ -55,12 +55,12 @@ Un établissement financier envisage de recourir à un système tiers reposant e
 
 ## Threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Threat and resilience assurance (EN/FR)](docs/DETERMINISTIC_DECISION_ASSURANCE_EN_FR.md)
+- [Threat and resilience assurance (EN/FR)](docs/DETERMINISTIC_DECISION_ASSURANCE.en-fr.md)
 
 
 ## Decision governance and outcome assurance / Gouvernance décisionnelle et assurance des résultats
 
-- [Deterministic decision governance (EN/FR)](05-governance/deterministic-decision-governance-and-outcome-assurance_en_fr.md)
+- [Deterministic decision governance (EN/FR)](05-governance/deterministic-decision-governance-and-outcome-assurance.en-fr.md)
 
 
 ## Scenario status / Statut du scénario
